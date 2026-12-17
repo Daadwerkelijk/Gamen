@@ -7,7 +7,7 @@ Overzicht van wat tot 17 december 2026 is besproken over games, platformen en ke
 **Apparaten**
 - Tablet: Honor Pad 10 (Snapdragon 7 Gen 3, 8 GB RAM, 12,1 inch, Android). Gebruikt op vakantie met matig internet.
 - Console: PS5.
-- Mobiel: Clash Royale.
+- Telefoon: Google Pixel 10 Pro (Android), op dit moment. Hierop speelt hij Clash Royale.
 
 **Smaak**
 - Turn-based strategie en tactiek. X-COM en Final Fantasy Tactics heeft de speler al lang gespeeld.
@@ -17,7 +17,12 @@ Overzicht van wat tot 17 december 2026 is besproken over games, platformen en ke
 - Interesse in: Star Wars Zero Company, 007 First Light, Baldur's Gate 3.
 - Verwacht binnenkort met GTA 6 te beginnen.
 
-**Randvoorwaarden voor mobiel**
+**Beoordelingscriterium: balans tussen speelduur, herspeelbaarheid en kosten**
+- Elk koopadvies weegt drie dingen tegen elkaar af: hoe lang het duurt om het spel uit te spelen, hoe vaak je het opnieuw wilt spelen, en wat het kost.
+- Toon de berekening, bijvoorbeeld: prijs ÷ speelduur hoofdverhaal = prijs per uur. Als het spel herspeelbaar is, reken dan ook met de verwachte totale speeltijd. Noem bij elk getal de bron.
+- Een duur spel kan passen als het veel uren of veel herspeelwaarde geeft. Een goedkoop spel past niet als het kort is en weinig herspeelwaarde heeft.
+
+**Randvoorwaarden voor mobiel (tablet en telefoon)**
 - Moet offline speelbaar zijn (vakantie, matig internet).
 - Liefst eenmalige aankoop zonder energie-, gacha- of advertentielimieten.
 
